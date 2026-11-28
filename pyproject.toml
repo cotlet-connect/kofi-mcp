@@ -1,0 +1,29 @@
+[project]
+name = "kofi-mcp"
+version = "1.1.0"
+description = "Connect Ko-fi to Claude Code, ChatGPT and any AI agent through Cotlet.dev, a hosted MCP server. No Ko-fi API key needed."
+readme = "README.md"
+license = "Elastic-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Cotlet.dev", email = "contact@cotlet.dev" }]
+keywords = ["ko-fi", "ko-fi api", "ko-fi mcp", "mcp server", "claude", "chatgpt", "ai agent", "cotlet"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Office/Business"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://cotlet.dev/integrations/mcp/kofi?utm_source=pypi&utm_medium=package&utm_campaign=kofi"
+Source = "https://github.com/cotlet-connect/kofi-mcp"
+
+[project.scripts]
+kofi-mcp = "kofi_agent:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel.force-include]
+"kofi_agent.py" = "kofi_agent.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["kofi_agent.py", "README.md", "LICENSE", "mcp.json", "Dockerfile", "glama.json", "skills", "examples", ".cursor"]
