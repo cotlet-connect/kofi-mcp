@@ -114,6 +114,82 @@ python3 kofi_agent.py tools     # list Cotlet.dev tools
 python3 kofi_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Ko-fi
+
+These are real jobs Ko-fi users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Ko-fi account.
+
+### Shop and orders
+
+#### Can ChatGPT or Claude help me schedule shop items in Ko-fi and check they went live?
+
+Yes. With Cotlet, your agent opens the Shop items in your signed-in Ko-fi account, lists the ones scheduled to go live this week and which are not public, and publishes the ones that did not appear. Nothing changes until you say yes.
+
+Ask your agent: "List my Ko-fi shop items scheduled to go live this week, show which are not public and publish the ones that did not appear. Ask me first."
+
+#### Can ChatGPT or Claude help me fulfil Ko-fi orders and commissions on time?
+
+Yes. With Cotlet, your agent reads the Orders and Commissions in your Ko-fi account and lists everything not fulfilled yet, with the supporter, the item and the days waiting, oldest first. It only reads, so nothing changes in Ko-fi.
+
+Ask your agent: "List my Ko-fi shop orders and commissions that are not fulfilled, with the supporter, the item and the days waiting, oldest first."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to post the list to Slack.
+
+#### Can ChatGPT or Claude help me with invoices for buyers in Ko-fi?
+
+Partly. With Cotlet, your agent reads this month's shop orders in your Ko-fi account and prepares an invoice text for each with the item, amount and date. It is a draft you send or file yourself, and Cotlet sends nothing.
+
+Ask your agent: "For each Ko-fi shop order this month without an invoice, prepare an invoice text with the item, amount and date. Send nothing."
+
+### Fees and income
+
+#### Can ChatGPT or Claude help me with Ko-fi fees for tax and VAT records?
+
+Yes. With Cotlet, your agent reads the payments in your Ko-fi account and lists this month's fees per payment with the date and the amount in a table you can give your accountant. It is a copy you keep, and nothing changes in Ko-fi.
+
+Ask your agent: "List this month's Ko-fi fees per payment with date and amount in a table I can give my accountant."
+
+As an API endpoint: Yes. Save the fee table as an endpoint in Cotlet and call it on the first of each month from n8n, Make or Zapier to fill a Google Sheet.
+
+#### Can ChatGPT or Claude help me see Ko-fi membership tiers and who pays what?
+
+Yes. With Cotlet, your agent reads the Memberships in your Ko-fi account and lists your members by tier with their start date, plus the total monthly income from memberships. It only reads.
+
+Ask your agent: "List my Ko-fi members by tier with their start date and the total monthly income from memberships."
+
+As an API endpoint: Yes. Save the members list as an endpoint in Cotlet and call it on the first of each month from n8n, Make or Zapier to email it to you.
+
+### Supporters and goals
+
+#### Can ChatGPT or Claude help me thank new supporters in Ko-fi?
+
+Yes. Ko-fi lets you message a supporter from My Supporters. With Cotlet, your agent lists who joined or tipped this week and drafts a personal thank-you for each one. Nothing is sent until you say yes.
+
+Ask your agent: "List Ko-fi supporters who joined or tipped this week and draft a personal thank-you message to each. Send after my OK."
+
+As an API endpoint: Yes. Save the new-supporter list as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to get the names and drafts by email.
+
+#### Can ChatGPT or Claude help me get my Ko-fi goal progress and supporter list for my website?
+
+Yes. With Cotlet, your agent reads your Ko-fi Goal progress and the list of supporters who agreed to be shown, and gives you both ready to paste on your site. It only reads.
+
+Ask your agent: "Show my current Ko-fi Goal progress and the list of supporters who agreed to be shown, so I can put them on my site."
+
+As an API endpoint: Yes. Save the read as an endpoint in Cotlet that returns goal progress and supporter names as JSON, and call it from a script on your site or from n8n or Make.
+
+### Posts and backups
+
+#### Can ChatGPT or Claude help me schedule a post or premium extra in Ko-fi?
+
+Yes. With Cotlet, your agent opens New post in your Ko-fi account, fills in next week's post, attaches the extra file and sets the publish date you give. Nothing is saved or published until you say yes.
+
+Ask your agent: "Prepare my Ko-fi post for next week with the extra file attached and set it to publish on the date I give. Show me before saving."
+
+#### Can ChatGPT or Claude help me back up my posts and shop content in Ko-fi?
+
+Yes. Ko-fi's help centre shows no export of posts or shop items. With Cotlet, your agent reads your posts and shop item descriptions in your signed-in account and saves them to one document you keep. It only reads.
+
+Ask your agent: "Export my Ko-fi posts and shop item descriptions to one document I can keep."
+
 ## Questions from Ko-fi users
 
 **Does Ko-fi have an API?**
